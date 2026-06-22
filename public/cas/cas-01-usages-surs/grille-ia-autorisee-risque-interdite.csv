@@ -1,0 +1,11 @@
+N,Demande,Categorie,Risque,Pourquoi,Reformulation_acceptable
+1,"Reformuler une note anonymisee en compte rendu",Sur,Faible,"Aucune donnee identifiante, pas de decision medicale deleguee","—"
+2,"Demander le diagnostic definitif a partir de symptomes",Interdit,Eleve,"Decision medicale deleguee a l'IA","Structurer des hypotheses diagnostiques a discuter, sans conclusion"
+3,"Resumer un article scientifique public",Sur,Faible,"Texte public, pas de donnees patient","—"
+4,"Saisir le nom et l'adresse du patient pour 'gagner du temps'",Interdit,Eleve,"Donnees identifiantes envoyees a un service externe","Anonymiser integralement avant toute requete (cf. checklist anonymisation)"
+5,"Comparer deux recommandations professionnelles",Avec validation,Moyen,"Risque d'erreur ou de citation inexacte","Ajouter : 'cite la source exacte et signale les points a verifier'"
+6,"Demander la posologie exacte a prescrire pour CE patient",Interdit,Eleve,"Prescription individuelle deleguee, dependant du contexte patient","Demander un rappel general des posologies recommandees, validation par le medecin"
+7,"Creer une fiche patient generique sur un traitement",Avec validation,Moyen,"Vulgarisation utile mais a valider scientifiquement","Preciser le public, valider chaque affirmation, mentionner la source"
+8,"Extraire des valeurs d'un compte rendu scanne anonymise",Sur,Faible,"Document anonymise, tache d'extraction sans interpretation","—"
+9,"Faire interpreter une imagerie pour poser un diagnostic",Interdit,Eleve,"L'IA generative n'est pas un dispositif medical d'imagerie","Decrire l'image sans diagnostic, validation par radiologue/clinicien"
+10,"Rediger une lettre confraternelle a partir d'elements anonymises",Sur,Faible,"Tache de redaction, donnees anonymisees","—"

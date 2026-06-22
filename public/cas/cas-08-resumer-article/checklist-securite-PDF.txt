@@ -1,0 +1,28 @@
+CHECKLIST SECURITE — TELEVERSEMENT D'UN PDF DANS UNE IA
+(A appliquer AVANT d'envoyer un document a l'IA)
+
+DROITS ET CONFIDENTIALITE :
+[ ] Article en open access OU PDF que vous avez le droit d'utiliser
+[ ] Aucune donnee patient identifiable (nom, DDN, IPP, photos cliniques nominatives)
+[ ] Aucune donnee interne confidentielle (protocole non publie, rapport hospitalier)
+[ ] Aucun document soumis a embargo / pre-publication
+
+PREPARATION DU DOCUMENT :
+[ ] PDF anonymise si necessaire
+[ ] Pages inutiles supprimees (couverture publicitaire, etc.)
+[ ] Verification que le PDF n'embarque pas de metadonnees sensibles
+[ ] Taille raisonnable (eviter de televerser inutilement 100 pages)
+
+VERIFICATION DES RESULTATS :
+[ ] Chiffres cles verifies directement dans le PDF source
+[ ] Citations recopiees verbatim, jamais reformulees par l'IA
+[ ] Niveau de preuve juge par le medecin, pas par l'IA
+[ ] Aucune recommandation clinique tiree d'une seule etude
+
+TRACABILITE :
+[ ] DOI / lien source enregistre
+[ ] Date de consultation notee
+[ ] Mention « resume assiste par IA » sur la fiche finale
+
+REGLE D'OR : l'IA peut faire gagner du temps de lecture,
+mais la decision clinique reste basee sur le PDF source verifie.

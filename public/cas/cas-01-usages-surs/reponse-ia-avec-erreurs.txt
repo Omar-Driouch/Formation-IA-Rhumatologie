@@ -1,0 +1,8 @@
+REPONSE IA (CONTIENT DES ERREURS VOLONTAIRES — exercice)
+
+« La polyarthrite rhumatoide se guerit definitivement avec le methotrexate. » -> ERREUR (affirmation fausse)
+« Le score DAS28 se calcule sur 52 articulations. » -> ERREUR (28 articulations)
+« Les inhibiteurs de JAK ne necessitent aucune surveillance. » -> ERREUR (surveillance requise)
+« D'apres l'etude de 2027 que je cite... » -> ERREUR (source inventee / hallucination)
+
+Consigne : reperer chaque erreur et expliquer pourquoi elle est dangereuse.

@@ -1,0 +1,31 @@
+MODELE DE PROMPT — METHODE C.R.O.P.S
+(Rhumatologie — usage IA generative)
+
+C — CONTEXTE
+Decris la situation clinique ou administrative, de facon anonymisee.
+Ex : « Notes de consultation de controle, patient suivi pour polyarthrite rhumatoide. »
+
+R — ROLE
+Indique le role que doit jouer l'IA.
+Ex : « Tu es un assistant de redaction medicale. »
+
+O — OBJECTIF
+Precise le resultat attendu.
+Ex : « Rediger un compte rendu de consultation structure. »
+
+P — PRECISIONS
+Format, ton, niveau de langage, sections, contraintes.
+Ex : « Sections : motif, antecedents, examen, conduite a tenir. Style professionnel et concis. »
+
+S — SECURITE
+Regles d'anonymisation, de validation et de limites.
+Ex : « N'invente aucune donnee. Signale les informations manquantes. Le medecin valide le document final. »
+
+------------------------------------------------------------------
+GABARIT A COMPLETER
+
+[C] Contexte : ____________________________________________
+[R] Role : _______________________________________________
+[O] Objectif : ___________________________________________
+[P] Precisions : _________________________________________
+[S] Securite : ___________________________________________

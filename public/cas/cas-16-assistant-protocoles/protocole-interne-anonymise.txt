@@ -1,0 +1,60 @@
+PROTOCOLE INTERNE — ANONYMISE (exemple pedagogique)
+INITIATION D'UN TRAITEMENT NECESSITANT UNE SURVEILLANCE BIOLOGIQUE
+(Anti-TNF, JAK inhibiteurs, IL-17, IL-6, MTX...)
+
+============================================================
+ETAPE 1 — BILAN PRE-THERAPEUTIQUE
+============================================================
+- NFS, plaquettes
+- Transaminases (ALAT, ASAT), GGT, phosphatases alcalines
+- Creatinine + DFG estime
+- Bilan lipidique a jeun
+- Serologies VHB (Ag HBs, Ac anti-HBs, Ac anti-HBc), VHC, VIH (avec accord patient)
+- Recherche tuberculose latente : IGRA (Quantiferon) + radiographie thoracique
+- Beta-hCG si femme en age de procreer
+
+============================================================
+ETAPE 2 — MISE A JOUR VACCINALE
+============================================================
+- Verifier carnet de vaccination
+- Recommander : pneumocoque, grippe annuelle, zona, dTP
+- Eviter les vaccins vivants pendant le traitement
+- Reporter l'initiation si vaccin vivant recent (< 4 semaines)
+
+============================================================
+ETAPE 3 — INFORMATION PATIENT
+============================================================
+- Remettre la fiche d'information dediee au traitement
+- Expliquer : benefices, effets indesirables, signes d'alerte
+- Recueillir le consentement eclaire
+- Remettre une carte de surveillance (a porter sur soi)
+
+============================================================
+ETAPE 4 — VALIDATION MEDICALE
+============================================================
+- Verification de l'absence de contre-indication
+- Verification de la coherence du bilan
+- Decision d'initiation tracee dans le dossier
+- Signature du medecin prescripteur
+
+============================================================
+ETAPE 5 — PROGRAMMATION DU SUIVI
+============================================================
+- Controle biologique a S4 (NFS, transaminases, creatinine, CRP)
+- Puis controle a S12, S24, S52
+- Adapter la frequence en cas d'anomalie
+- Consultation de suivi a S6 puis tous les 3-6 mois
+
+============================================================
+ETAPE 6 — TRACABILITE
+============================================================
+- Consigner la date d'initiation, le numero de lot, le traitement
+- Archiver le consentement signe
+- Mettre a jour la liste des patients sous biotherapie / JAKi
+- Declarer tout effet indesirable (pharmacovigilance)
+
+============================================================
+NOTE
+============================================================
+Document fictif a usage de formation. Ne remplace AUCUN protocole reel
+de service ou de cabinet. Chaque structure doit elaborer son protocole valide.

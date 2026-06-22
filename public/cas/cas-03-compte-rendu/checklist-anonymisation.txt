@@ -1,0 +1,20 @@
+CHECKLIST D'ANONYMISATION — A APPLIQUER AVANT TOUTE UTILISATION DE L'IA
+
+A SUPPRIMER SYSTEMATIQUEMENT :
+[ ] Nom et prenom
+[ ] Date de naissance / age exact remplace par tranche si possible
+[ ] Numero de dossier / IPP / NIR
+[ ] Adresse postale, code postal, ville precise
+[ ] Numero de telephone, e-mail
+[ ] Nom du medecin, du cabinet, de l'etablissement
+[ ] Dates precises (remplacer par « J0 », « M3 », « date 1 »...)
+[ ] Tout identifiant indirect (profession rare, lien familial nommant un tiers)
+
+A CONSERVER (utile et non identifiant) :
+[ ] Sexe
+[ ] Tranche d'age
+[ ] Diagnostic / pathologie
+[ ] Donnees cliniques et biologiques anonymes
+[ ] Traitements et posologies
+
+REGLE D'OR : en cas de doute, on retire. L'IA n'a pas besoin de l'identite pour aider.

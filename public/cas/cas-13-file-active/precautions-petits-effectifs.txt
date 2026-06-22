@@ -1,0 +1,31 @@
+PRECAUTIONS — ANALYSE D'UNE FILE ACTIVE PAR IA
+
+EFFECTIFS :
+- < 30 patients : descriptif uniquement, aucune extrapolation.
+- < 10 patients dans un sous-groupe : ne pas calculer de pourcentage isole.
+- Toujours afficher N a cote des %.
+
+DONNEES MANQUANTES (NA) :
+- Compter et afficher le nombre de NA par colonne.
+- Ne pas remplacer un NA par une moyenne sans le mentionner.
+- Si > 20% de NA sur une colonne cle : interpretation tres prudente.
+
+INTERPRETATION :
+- Correlation ≠ causalite.
+- Pas de comparaison entre traitements sans randomisation.
+- Pas d'inference sur l'efficacite a partir d'un suivi descriptif.
+- Pas de classement « meilleur traitement ».
+
+VERIFICATION DES CALCULS PAR L'IA :
+[ ] Recompter manuellement N par groupe sur un echantillon
+[ ] Verifier la moyenne d'1 colonne avec une formule Excel/Python
+[ ] Verifier qu'aucun patient n'est compte deux fois
+[ ] Verifier l'unite de chaque variable (CRP en mg/L vs mg/dL)
+
+SECURITE :
+[ ] CSV anonymise (aucun nom, DDN, IPP)
+[ ] CSV stocke localement, pas dans le cloud non securise
+[ ] Reponse IA archivee avec le prompt utilise
+[ ] Mention « analyse assistee par IA » sur tout document derive
+
+REGLE D'OR : sur une petite cohorte, l'IA decrit, le medecin interprete.

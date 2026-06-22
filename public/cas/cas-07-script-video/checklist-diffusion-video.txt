@@ -1,0 +1,29 @@
+CHECKLIST — DIFFUSION D'UNE VIDEO PEDAGOGIQUE PATIENT
+(A appliquer AVANT publication / mise en salle d'attente)
+
+CONTENU MEDICAL :
+[ ] Aucun conseil therapeutique personnalise
+[ ] Aucune promesse de guerison
+[ ] Information conforme aux recommandations actuelles
+[ ] Pas de chiffres precis sans source
+[ ] Termine par une invitation a consulter
+
+FORME :
+[ ] Duree respectee (60 s max)
+[ ] Vocabulaire grand public (pas de jargon)
+[ ] Texte a l'ecran lisible (gros caracteres, contraste)
+[ ] Voix off claire, debit lent
+[ ] Sous-titres presents (accessibilite)
+
+DROITS ET MENTIONS :
+[ ] Mention « video pedagogique, ne remplace pas une consultation »
+[ ] Mention « validation medicale : Dr X, date »
+[ ] Pas d'image / voix d'un patient reel sans consentement ecrit
+[ ] Musique et illustrations libres de droits
+
+VALIDATION :
+[ ] Script relu et valide par un medecin
+[ ] Video relue avant diffusion
+[ ] Date de revision prevue (max 12 mois)
+
+REGLE D'OR : ce qui est diffuse engage le medecin qui l'a valide.

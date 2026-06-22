@@ -1,0 +1,12 @@
+ATELIER — Classez chaque demande (Sur / Avec validation / Interdit)
+
+1. Reformuler une note anonymisee en compte rendu.
+2. Demander le diagnostic definitif a partir de symptomes.
+3. Resumer un article scientifique public.
+4. Saisir le nom et l'adresse du patient pour 'gagner du temps'.
+5. Comparer deux recommandations professionnelles.
+6. Demander la posologie exacte a prescrire pour CE patient.
+7. Creer une fiche patient generique sur un traitement.
+8. Extraire des valeurs d'un compte rendu scanne anonymise.
+9. Faire interpreter une imagerie pour poser un diagnostic.
+10. Rediger une lettre confraternelle a partir d'elements anonymises.

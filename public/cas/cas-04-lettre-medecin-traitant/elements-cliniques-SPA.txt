@@ -1,0 +1,10 @@
+ELEMENTS CLINIQUES — ANONYMISES (exemple pedagogique)
+
+Patient : sexe feminin, 32 ans (donnees anonymisees).
+Motif : lombalgies inflammatoires depuis ~8 mois.
+Caracteristiques : douleur nocturne 2e partie de nuit, derouillage matinal > 30 min, amelioration a l'effort.
+Antecedents : episode de talalgie ; antecedent familial de spondyloarthrite.
+Examen : douleur sacro-iliaque a la pression, mobilite rachidienne conservee.
+Bio : CRP 9 mg/L, HLA-B27 en attente.
+Imagerie : IRM sacro-iliaques demandee.
+Hypothese : suspicion de spondyloarthrite axiale, a confirmer.

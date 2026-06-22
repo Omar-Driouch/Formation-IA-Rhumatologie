@@ -1,0 +1,29 @@
+CHECKLIST SECURITE — IMAGES GENEREES PAR IA EN SANTE
+(A appliquer AVANT de montrer ou diffuser une image generee)
+
+CONTENU MEDICAL :
+[ ] Pas d'erreur anatomique majeure
+[ ] Pas de structure inventee qui n'existe pas
+[ ] Pas de confusion gauche/droite, dessus/dessous
+[ ] Proportions globalement coherentes
+[ ] Etiquettes (si presentes) verifiees mot par mot
+
+ASPECT PATIENT :
+[ ] Aucun aspect anxiogene (sang, plaie, douleur exageree)
+[ ] Ton visuel rassurant, couleurs douces
+[ ] Pas de stereotype (age, sexe, ethnie) inutile
+[ ] Image comprehensible sans formation medicale
+
+DROITS ET TRACABILITE :
+[ ] Outil de generation mentionne (ex : « image generee par IA »)
+[ ] Pas d'utilisation commerciale sans verifier la licence
+[ ] Pas de visage reel reconnaissable
+[ ] Aucune donnee patient utilisee comme source
+
+VALIDATION :
+[ ] Image relue et validee par le medecin
+[ ] Legende ecrite par le medecin (pas par l'IA seule)
+[ ] Mention « illustration pedagogique, non diagnostique »
+
+REGLE D'OR : une image generee par IA n'est PAS un examen medical.
+Elle illustre, elle n'examine pas.

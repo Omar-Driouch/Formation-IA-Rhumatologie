@@ -1,0 +1,9 @@
+Element,Description_a_remplir,Exemple
+Type de graphique,,"Courbe de Kaplan-Meier"
+Axe des X,,"Temps (mois), echelle 0-24"
+Axe des Y,,"Survie sans rechute (%), 0-100"
+Groupes compares,,"JAK-inhibiteur vs Placebo"
+Tendance principale,,"Survie sans rechute superieure dans le groupe JAKi a 24 mois"
+Valeurs chiffrees lisibles,,"S24 : 72% vs 48% ; HR 0.55 IC95% [0.40-0.75]"
+Limites d'interpretation,,"Effectif modere (n=412), duree de suivi courte (24 mois)"
+A verifier dans la legende/texte,,"Figure 3, page 517 — modalite de censure, definition rechute"

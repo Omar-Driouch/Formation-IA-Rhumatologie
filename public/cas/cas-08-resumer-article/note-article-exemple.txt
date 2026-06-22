@@ -1,0 +1,3 @@
+Pour cet atelier, utilisez un article scientifique PUBLIC (open access) ou un PDF anonymise fourni par le formateur.
+Ne televersez jamais un document contenant des donnees patients identifiables.
+Verifiez systematiquement les chiffres cles directement dans le PDF source.

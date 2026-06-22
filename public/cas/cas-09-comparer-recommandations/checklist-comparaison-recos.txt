@@ -1,0 +1,28 @@
+CHECKLIST — COMPARAISON DE RECOMMANDATIONS PAR IA
+(A appliquer apres la generation du tableau comparatif)
+
+SOURCES :
+[ ] Les 2 documents sont des sources officielles (EULAR, ACR, SFR, HAS...)
+[ ] La version (annee) de chaque document est verifiee
+[ ] Les passages cites ont ete recopies depuis la source
+
+CONTENU :
+[ ] Chaque ligne du tableau cite des recommandations reellement presentes
+[ ] Aucune recommandation inventee par l'IA
+[ ] Les « non traite » sont confirmes par lecture du document
+[ ] Les chiffres (posologies, seuils, durees) ont ete revérifies
+
+INTERPRETATION :
+[ ] Pas de jugement de valeur entre les 2 documents
+[ ] Differences expliquees objectivement
+[ ] Cas particuliers (grossesse, sujet age...) couverts
+[ ] Impact pratique formule de facon prudente
+
+VALIDATION :
+[ ] Reference exacte (chapitre / page) inscrite pour chaque ligne
+[ ] Tableau relu par un medecin avant utilisation
+[ ] Mention « comparaison assistee par IA » presente
+[ ] Date de revision prevue
+
+REGLE D'OR : l'IA aide a comparer plus vite,
+mais c'est la lecture humaine qui valide chaque ligne.

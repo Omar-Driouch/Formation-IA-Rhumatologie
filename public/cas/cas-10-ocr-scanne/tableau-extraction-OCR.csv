@@ -1,0 +1,11 @@
+Type_information,Valeur_extraite,Unite,Date,Commentaire
+CRP,14,mg/L,J0,Lisible
+VS,32,mm/h,J0,Lisible
+Hemoglobine,12.8,g/dL,J0,Lisible
+Leucocytes,7.2,G/L,J0,Lisible
+Plaquettes,285,G/L,J0,Lisible
+Creatinine,72,umol/L,J0,Lisible
+ALAT,28,UI/L,J0,Lisible
+GGT,?,UI/L,J0,A verifier sur l'original (chiffre flou)
+Facteur rhumatoide,positif,—,J0,Texte lisible
+Anti-CCP,?,—,J0,Illisible — relire scan

@@ -1,0 +1,33 @@
+CHECKLIST — ANONYMISATION D'UN DOCUMENT SCANNE AVANT OCR
+(A appliquer AVANT d'envoyer le scan a l'IA)
+
+A MASQUER SUR LE SCAN (avant import) :
+[ ] Nom et prenom (en-tete, signature, tampons)
+[ ] Date de naissance / age exact
+[ ] Numero de dossier / IPP / NIR
+[ ] Adresse postale, telephone, email
+[ ] Nom du medecin prescripteur, du cabinet, du laboratoire
+[ ] Code-barres, QR code (souvent identifiants)
+[ ] En-tete et pied de page de l'etablissement
+[ ] Photo / vignette d'identite
+
+TECHNIQUES SIMPLES :
+- Caviarder au feutre noir + photocopier la version masquee
+- Outil PDF : rectangle noir opaque, puis « aplatir »
+- Photo : application de masquage (Snapseed, Pixlr...) avant import
+
+A CONSERVER (utile pour l'analyse) :
+[ ] Type d'examen (biologie, IRM, radio...)
+[ ] Valeurs numeriques
+[ ] Unites
+[ ] Date relative (J0, M3...)
+[ ] Commentaires medicaux non identifiants
+
+APRES OCR :
+[ ] Verification visuelle du tableau extrait
+[ ] Aucune donnee identifiante visible dans la sortie
+[ ] Chaque valeur clef recoupée avec l'original
+[ ] Document source archive separement (hors IA)
+
+REGLE D'OR : si le scan contient encore une seule donnee identifiante,
+NE PAS L'ENVOYER A L'IA.

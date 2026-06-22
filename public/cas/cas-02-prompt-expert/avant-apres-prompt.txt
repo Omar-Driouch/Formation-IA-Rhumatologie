@@ -1,0 +1,47 @@
+EXEMPLES AVANT / APRES — METHODE C.R.O.P.S
+(3 cas pour montrer la generalisation de la methode)
+
+============================================================
+EXEMPLE 1 — COMPTE RENDU DE CONSULTATION
+============================================================
+
+AVANT (prompt faible)
+« Fais-moi un compte rendu pour ce patient. »
+
+APRES (prompt C.R.O.P.S)
+« Tu es un assistant de redaction medicale. A partir des notes anonymisees ci-dessous, redige un compte rendu de consultation en rhumatologie.
+Sections : motif, antecedents pertinents, symptomes actuels, examen clinique, hypotheses discutees, examens demandes, conduite a tenir.
+N'invente aucune donnee. Signale les informations manquantes sous 'A verifier'.
+Style professionnel et concis. »
+
+============================================================
+EXEMPLE 2 — LETTRE AU MEDECIN TRAITANT
+============================================================
+
+AVANT (prompt faible)
+« Ecris une lettre au medecin traitant pour ce patient. »
+
+APRES (prompt C.R.O.P.S)
+« Tu es un rhumatologue qui redige une lettre confraternelle au medecin traitant. A partir des elements cliniques anonymises ci-dessous, redige une lettre courte et professionnelle.
+Structure : formule d'ouverture, contexte, elements cliniques, examens demandes, conduite a tenir, formule de cloture.
+Ton confraternel, sans jargon inutile, pas de nom de patient, pas de DDN.
+Signale toute information manquante par '(a preciser)'. »
+
+============================================================
+EXEMPLE 3 — FICHE PATIENT (VULGARISATION)
+============================================================
+
+AVANT (prompt faible)
+« Explique-moi les inhibiteurs de JAK pour mes patients. »
+
+APRES (prompt C.R.O.P.S)
+« Tu es un rhumatologue qui prepare une fiche d'information pour des patients adultes (niveau grand public).
+Objectif : expliquer en 1 page ce que sont les inhibiteurs de JAK, leur interet, les precautions et les effets indesirables a surveiller.
+Format : titres courts, phrases simples, max 250 mots, vouvoiement bienveillant.
+Securite : ne donne aucune posologie individuelle, ne remplace pas l'avis du medecin, indique 'consultez votre rhumatologue pour toute decision'. »
+
+============================================================
+A RETENIR
+============================================================
+Le meme schema C.R.O.P.S sert pour 90% des taches medicales :
+on change le Role et l'Objectif, on garde toujours Contexte, Precisions et Securite.

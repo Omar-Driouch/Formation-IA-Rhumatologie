@@ -1,0 +1,25 @@
+CHECKLIST DE SECURITE — 10 REGLES D'OR
+USAGE DE L'IA GENERATIVE EN RHUMATOLOGIE
+
+ANONYMISATION & DONNEES :
+1. [ ] J'anonymise TOUJOURS avant d'utiliser l'IA (nom, DDN, IPP, adresse).
+2. [ ] Je n'utilise que des documents anonymises ou publics (open access).
+3. [ ] Je verifie qu'aucune metadonnee identifiante ne reste (PDF, photo, scan).
+
+DECISION MEDICALE :
+4. [ ] Je ne delegue JAMAIS la decision diagnostique a l'IA.
+5. [ ] Je ne delegue JAMAIS la prescription / posologie a l'IA.
+6. [ ] Je distingue : description (OK) ≠ aide a la lecture (prudence) ≠ diagnostic (NON).
+
+VALIDATION :
+7. [ ] Je relis et valide chaque document avant integration au dossier.
+8. [ ] Je verifie les chiffres, les sources, les unites.
+9. [ ] J'ajoute la mention « assistee par IA » sur les documents derives.
+
+TRACABILITE :
+10. [ ] Je conserve le prompt + la reponse + la validation pour les usages sensibles.
+
+---
+
+EN CAS DE DOUTE : on retire / on ne fait pas.
+L'IA est un OUTIL au service du medecin, pas un substitut.

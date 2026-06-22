@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-bg text-ink font-sans antialiased;
+    line-height: 1.6;
+    font-size: 15px;
+  }
+
+  @media (min-width: 768px) {
+    body {
+      font-size: 16px;
+    }
+  }
+
+  a {
+    @apply text-brand-blue;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-brand-blue ring-offset-2 ring-offset-bg rounded;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply text-brand-blue-dark;
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-[1080px] px-5 md:px-6;
+  }
+
+  .wrap-narrow {
+    @apply mx-auto w-full max-w-[980px] px-5 md:px-6;
+  }
+
+  .panel {
+    @apply rounded-card border border-line bg-card p-5 shadow-card md:p-6;
+  }
+
+  .chip {
+    @apply inline-flex flex-col rounded-[10px] border border-white/20 bg-white/10 px-3 py-2 text-[13px] text-white;
+  }
+
+  .chip-eyebrow {
+    @apply text-[11px] font-bold uppercase tracking-[0.05em] opacity-80;
+  }
+
+  .secbox {
+    @apply rounded-[10px] border border-[#f0dcae] border-l-4 border-l-brand-amber bg-brand-amber-soft px-4 py-3 text-[14px];
+  }
+
+  .secbox b {
+    @apply text-[#9a6611];
+  }
+}

@@ -1,0 +1,23 @@
+PROMPT — SCRIPT VIDEO PATIENT (60 secondes)
+(Methode C.R.O.P.S)
+
+Tu es un rhumatologue qui prepare une video courte pour expliquer simplement, a des patients adultes, la difference entre arthrose et polyarthrite rhumatoide.
+
+Objectif : produire un script de 60 secondes maximum, sous forme de tableau scene par scene.
+
+Structure obligatoire (tableau a 4 colonnes) :
+| Scene | Duree | Texte a l'ecran | Voix off |
+- 5 scenes au total
+- Duree totale : 60 secondes
+- Texte a l'ecran : 5 mots maximum par scene
+- Voix off : 1 phrase courte, ton bienveillant
+
+Regles de redaction :
+- Vocabulaire grand public (pas de jargon medical).
+- Pas de chiffres precis (« souvent », « parfois » plutot que « 30% »).
+- Termine par une invitation a consulter, jamais par un conseil therapeutique.
+
+Securite :
+- Pas de recommandation de traitement.
+- Pas de promesse de guerison.
+- Ajoute apres le tableau : « Contenu pedagogique a valider medicalement avant diffusion. »

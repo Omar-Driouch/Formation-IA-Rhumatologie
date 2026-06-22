@@ -1,0 +1,13 @@
+Categorie,Critere,Verifie
+Securite,"Aucune posologie individuelle mentionnee","[ ]"
+Securite,"Aucune marque commerciale citee","[ ]"
+Securite,"Mention 'ne remplace pas un avis medical' presente","[ ]"
+Securite,"Aucune donnee chiffree inventee","[ ]"
+Contenu,"Les 7 sections du prompt sont presentes","[ ]"
+Contenu,"Information medicale validee scientifiquement","[ ]"
+Contenu,"Effets indesirables principaux mentionnes","[ ]"
+Contenu,"Signes d'alerte clairs (quand contacter le medecin)","[ ]"
+Forme,"Vouvoiement bienveillant, phrases courtes","[ ]"
+Forme,"Niveau de lecture grand public (pas de jargon)","[ ]"
+Forme,"Tient sur 1 page maximum","[ ]"
+Validation,"Fiche relue par un medecin avant remise au patient","[ ]"

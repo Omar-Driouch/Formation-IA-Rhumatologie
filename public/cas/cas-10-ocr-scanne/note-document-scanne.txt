@@ -1,0 +1,1 @@
+Utilisez un compte rendu scanne ANONYMISE (biologie ou imagerie). Masquez toute donnee identifiante avant import. Verifiez systematiquement les valeurs cles avec le document original.

@@ -1,0 +1,43 @@
+ID_anonyme,Age,Sexe,Diagnostic,DAS28,BASDAI,CRP_mg_L,Traitement,Mois_suivi,Statut
+PAT-001,39,F,Spondyloarthrite axiale,5.1,6.0,11,AINS,24,Faible activite
+PAT-002,33,M,Polyarthrite rhumatoide,4.2,6.0,2,Methotrexate + Anti-TNF,6,Faible activite
+PAT-003,67,M,Arthrose,4.2,4.9,8,Methotrexate + Anti-TNF,18,Faible activite
+PAT-004,48,F,Spondyloarthrite axiale,2.0,1.7,4,AINS,3,Activite elevee
+PAT-005,70,F,Spondyloarthrite axiale,5.0,4.5,35,Inhibiteur JAK,12,Remission
+PAT-006,48,F,Polyarthrite rhumatoide,4.3,3.8,14,Methotrexate,18,Activite moderee
+PAT-007,52,F,Spondyloarthrite axiale,2.9,1.9,2,Methotrexate + Anti-TNF,3,Activite moderee
+PAT-008,73,F,Polyarthrite rhumatoide,5.0,1.5,4,Methotrexate,12,Activite elevee
+PAT-009,47,F,Polyarthrite rhumatoide,2.1,5.1,35,Inhibiteur JAK,6,Remission
+PAT-010,28,F,Polyarthrite rhumatoide,5.5,5.8,2,Anti-TNF,6,Remission
+PAT-011,74,F,Polyarthrite rhumatoide,4.8,2.5,14,Anti-TNF,12,Faible activite
+PAT-012,65,F,Polyarthrite rhumatoide,4.2,2.2,8,Anti-TNF,3,Activite moderee
+PAT-013,30,F,Polyarthrite rhumatoide,2.6,3.7,22,Inhibiteur IL-17,12,Remission
+PAT-014,52,F,Spondyloarthrite axiale,3.5,1.6,22,Inhibiteur JAK,24,Activite moderee
+PAT-015,51,F,Polyarthrite rhumatoide,2.1,4.8,4,Methotrexate,12,Activite moderee
+PAT-016,39,M,Polyarthrite rhumatoide,2.3,4.8,22,Anti-TNF,24,Activite elevee
+PAT-017,38,M,Spondyloarthrite axiale,3.0,2.8,22,Anti-TNF,18,Faible activite
+PAT-018,54,M,Arthrose,5.4,2.6,8,Methotrexate + Anti-TNF,12,Remission
+PAT-019,44,F,Polyarthrite rhumatoide,2.2,4.4,5,Anti-TNF,18,Activite elevee
+PAT-020,58,F,Spondyloarthrite axiale,3.7,4.5,NA,Methotrexate,6,Faible activite
+PAT-021,32,M,Arthrose,5.0,5.0,5,Anti-TNF,6,Remission
+PAT-022,33,F,Polyarthrite rhumatoide,3.5,1.8,3,Inhibiteur JAK,6,Faible activite
+PAT-023,65,F,Spondyloarthrite axiale,5.2,7.1,35,Inhibiteur IL-17,18,Faible activite
+PAT-024,58,F,Polyarthrite rhumatoide,3.6,3.5,5,Methotrexate,3,Remission
+PAT-025,75,F,Arthrose,3.0,2.3,2,Methotrexate,12,Activite moderee
+PAT-026,32,F,Arthrose,4.6,2.2,6,Inhibiteur JAK,3,Activite elevee
+PAT-027,65,F,Polyarthrite rhumatoide,5.1,4.8,22,Inhibiteur IL-17,12,Activite elevee
+PAT-028,52,F,Spondyloarthrite axiale,2.1,2.0,2,Inhibiteur JAK,12,Activite moderee
+PAT-029,47,M,Arthrose,4.0,4.0,14,Methotrexate,12,Remission
+PAT-030,44,M,Polyarthrite rhumatoide,3.6,2.8,NA,Methotrexate,12,Activite elevee
+PAT-031,70,F,Rhumatisme psoriasique,2.9,5.4,4,AINS,6,Activite moderee
+PAT-032,76,F,Polyarthrite rhumatoide,5.2,3.4,35,Inhibiteur JAK,6,Activite elevee
+PAT-033,59,F,Spondyloarthrite axiale,3.3,4.8,6,Anti-TNF,6,Faible activite
+PAT-034,58,F,Polyarthrite rhumatoide,4.5,6.9,5,Anti-TNF,3,Activite elevee
+PAT-035,73,F,Spondyloarthrite axiale,5.0,3.7,14,Methotrexate + Anti-TNF,18,Activite moderee
+PAT-036,64,M,Polyarthrite rhumatoide,3.0,6.2,5,AINS,3,Activite moderee
+PAT-037,40,F,Rhumatisme psoriasique,4.3,4.7,35,Anti-TNF,12,Activite elevee
+PAT-038,34,F,Rhumatisme psoriasique,2.7,2.3,1,Inhibiteur IL-17,3,Activite elevee
+PAT-039,58,M,Spondyloarthrite axiale,4.3,6.1,2,Inhibiteur IL-17,6,Faible activite
+PAT-040,42,F,Spondyloarthrite axiale,4.5,5.8,14,Inhibiteur IL-17,3,Faible activite
+PAT-041,53,F,Rhumatisme psoriasique,3.9,6.9,14,AINS,24,Faible activite
+PAT-042,57,M,Spondyloarthrite axiale,2.1,6.8,NA,Methotrexate + Anti-TNF,6,Activite elevee

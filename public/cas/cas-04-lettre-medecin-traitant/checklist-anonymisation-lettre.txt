@@ -1,0 +1,32 @@
+CHECKLIST D'ANONYMISATION — LETTRE AU MEDECIN TRAITANT
+(A appliquer AVANT d'envoyer le contenu a l'IA)
+
+A SUPPRIMER OBLIGATOIREMENT :
+[ ] Nom et prenom du patient
+[ ] Date de naissance / remplacer par tranche d'age si utile
+[ ] Numero de dossier / IPP / NIR / numero de securite sociale
+[ ] Adresse postale, code postal, ville precise
+[ ] Numero de telephone, e-mail
+[ ] Nom du medecin traitant, nom du cabinet, nom de l'etablissement
+[ ] Dates precises (utiliser 'J0', 'M3', 'date 1', 'fin 2024'...)
+[ ] Profession rare ou tout autre identifiant indirect
+
+A CONSERVER (utile pour rediger la lettre) :
+[ ] Sexe
+[ ] Tranche d'age
+[ ] Motif d'adressage
+[ ] Antecedents pertinents (anonymes)
+[ ] Symptomes et examen clinique
+[ ] Resultats biologiques / imagerie
+[ ] Hypothese diagnostique
+[ ] Examens complementaires demandes
+[ ] Conduite a tenir proposee
+
+APRES GENERATION PAR L'IA :
+[ ] Reinsertion manuelle des noms et coordonnees dans le document final
+[ ] Verification du ton confraternel
+[ ] Signature du medecin
+[ ] Aucune information cliniquement erronee
+
+REGLE D'OR : l'IA n'a pas besoin de l'identite pour rediger la lettre.
+On reinjecte les donnees nominatives uniquement dans le document final, hors IA.

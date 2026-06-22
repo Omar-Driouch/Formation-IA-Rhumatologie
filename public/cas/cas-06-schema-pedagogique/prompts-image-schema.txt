@@ -1,0 +1,45 @@
+PROMPTS — SCHEMA PEDAGOGIQUE
+(2 etapes : metaphore en texte, puis illustration)
+
+============================================================
+ETAPE 1 — METAPHORE PEDAGOGIQUE (prompt texte)
+============================================================
+
+Tu es un rhumatologue qui explique a un patient adulte (niveau grand public) le role des cytokines dans l'inflammation articulaire.
+
+Objectif : produire UNE metaphore simple et visuelle, en 5 lignes maximum, sans jargon.
+
+Regles :
+- Pas de terme technique sans explication immediate.
+- Image positive ou neutre, non anxiogene.
+- Termine par une phrase qui resume le mecanisme.
+
+============================================================
+EXEMPLE DE RESULTAT ATTENDU (etape 1)
+============================================================
+
+« Imaginez que votre articulation est une petite ville. En temps normal, tout est calme. Quand un signal d'alarme est declenche, des messagers appeles cytokines parcourent les rues et appellent les pompiers (les cellules inflammatoires). Si l'alarme reste allumee trop longtemps, les pompiers eux-memes finissent par abimer la ville. Les traitements modernes agissent comme un interrupteur qui calme cette alarme. »
+
+============================================================
+ETAPE 2 — ILLUSTRATION (prompt image)
+============================================================
+
+Creer une illustration medicale pedagogique, style aplat moderne, couleurs douces.
+Sujet : une articulation du genou vue en coupe simplifiee, avec :
+- Le cartilage en bleu clair
+- De petits personnages-messagers (cytokines) qui se deplacent
+- Quelques cellules inflammatoires representees comme de petits pompiers
+- Un interrupteur « ON / OFF » representant le traitement
+
+Style : illustration vectorielle, traits epais, fond blanc, etiquettes courtes en francais.
+Eviter : sang, details anatomiques anxiogenes, photo-realisme, texte medical complique.
+
+============================================================
+CHECKLIST DE VERIFICATION (apres generation)
+============================================================
+[ ] Pas d'erreur anatomique majeure
+[ ] Pas d'aspect anxiogene (sang, douleur exageree)
+[ ] Etiquettes lisibles et exactes
+[ ] Legende ajoutee par le medecin
+[ ] Source / outil de generation mentionne
+[ ] Image validee avant utilisation devant un patient

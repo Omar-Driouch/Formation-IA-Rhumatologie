@@ -1,0 +1,35 @@
+BONNES PRATIQUES MEDICO-LEGALES — IMAGES MEDICALES & IA
+(Rappels avant d'utiliser une IA generative sur une image medicale)
+
+PRINCIPES FONDAMENTAUX :
+- L'IA generative n'est PAS un dispositif medical de diagnostic (DM).
+- Toute description par IA reste a valider par un medecin specialiste.
+- La responsabilite medicale n'est jamais delegable a l'IA.
+
+3 NIVEAUX D'USAGE :
+[OK]       Description objective de ce qui est visible
+[PRUDENCE] Aide a la lecture, suggestion de zones a examiner
+[INTERDIT] Diagnostic delegue / proposition therapeutique
+
+DONNEES IDENTIFIANTES — A SUPPRIMER :
+[ ] Nom du patient (en-tete, etiquette, tampons)
+[ ] Date de naissance
+[ ] Numero de dossier / IPP
+[ ] Date d'examen precise (remplacer par « date 1 »)
+[ ] Nom du centre / praticien
+[ ] Visage, tatouage, signe distinctif
+[ ] Code-barres, QR code, numero de serie machine
+
+REGLES PRATIQUES :
+[ ] Image anonymisee AVANT envoi a l'IA
+[ ] Outil utilise mentionne dans le compte rendu (« description assistee par IA »)
+[ ] Description IA archivee separement, pas integree telle quelle au dossier
+[ ] Validation par medecin tracee (signature, date)
+[ ] Patient informe si l'IA a contribue a son parcours (selon contexte)
+
+EN CAS DE LITIGE :
+- Le medecin reste seul responsable du diagnostic et du traitement.
+- L'IA est un OUTIL, pas un avis medical.
+- Conserver la trace : prompt utilise + reponse IA + validation medicale.
+
+REGLE D'OR : decrire (OK) ≠ aider a lire (prudence) ≠ diagnostiquer (NON delegable).

@@ -1,0 +1,11 @@
+Categorie,Critere,Verifie
+Securite,"Aucune donnee identifiante presente (nom, DDN, IPP, adresse)","[ ]"
+Securite,"Aucune information inventee par l'IA (pas d'hallucination)","[ ]"
+Structure,"Toutes les sections du modele sont renseignees","[ ]"
+Structure,"Section 'A verifier' presente et complete","[ ]"
+Clinique,"Terminologie medicale correcte (pas de confusion de termes)","[ ]"
+Clinique,"Unites et valeurs biologiques coherentes (mg/L, mm/h, UI...)","[ ]"
+Clinique,"Posologies citees coherentes avec les recommandations","[ ]"
+Clinique,"Conduite a tenir coherente avec les symptomes et la bio","[ ]"
+Forme,"Style professionnel et concis, pas de jargon inutile","[ ]"
+Validation,"Document relu et valide par le medecin avant integration au dossier","[ ]"
